@@ -236,6 +236,13 @@ export default function LasheByRaePage() {
                 Book Your Set
               </a>
             </div>
+            <div className="flex justify-center mb-10 md:mb-14">
+              <img
+                src="/logo.png"
+                alt="Lashé by Raé"
+                className="w-40 md:w-48"
+              />
+            </div>
             <div className="space-y-5 md:space-y-6">
               {[
                 ['Fully tailored to you', 'Every set is adapted to your eye shape, natural lash and the look you want. No two sets are the same.'],
